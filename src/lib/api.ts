@@ -75,7 +75,7 @@ export interface DownloadOptions {
   toMp4?: boolean;
   /** libx264 quality for a re-encode, 0 to 51 (lower is better). Default 18. */
   crf?: number;
-  /** libx264 speed/size trade-off for a re-encode. Default `medium`. */
+  /** libx264 speed/size trade-off for a re-encode. Default `ultrafast`. */
   preset?: string;
 }
 
