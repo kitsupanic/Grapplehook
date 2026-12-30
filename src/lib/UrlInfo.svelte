@@ -21,7 +21,7 @@
   let filename = $state('');
   let toMp4 = $state(false);
   let crf = $state(18);
-  let preset = $state('medium');
+  let preset = $state('ultrafast');
   // Same list as PRESETS in src-tauri/src/core/download.rs, which rejects any other name.
   const PRESETS = ['ultrafast', 'superfast', 'veryfast', 'faster', 'fast', 'medium', 'slow', 'slower', 'veryslow'];
   let starting = $state(false);

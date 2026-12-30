@@ -69,7 +69,7 @@ impl Default for DownloadOptions {
             filename: None,
             to_mp4: false,
             crf: 18,
-            preset: "medium".into(),
+            preset: "ultrafast".into(),
         }
     }
 }
